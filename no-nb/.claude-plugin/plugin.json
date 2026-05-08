@@ -1,0 +1,14 @@
+{
+  "name": "no-nb",
+  "version": "1.0.0",
+  "description": "Translate English content into idiomatic Norwegian (bokmål by default, nynorsk on request) — by intent, not word-for-word. Auto-activates when the user asks to translate to Norwegian. Pairs with the humanizer plugin for the deeper Norwegian-language audit pass.",
+  "author": {
+    "name": "Floka AS",
+    "email": "post@floka.no",
+    "url": "https://floka.no"
+  },
+  "homepage": "https://github.com/Floka-as/floka-marketplace/tree/main/no-nb",
+  "repository": "https://github.com/Floka-as/floka-marketplace",
+  "license": "MIT",
+  "keywords": ["translation", "norwegian", "bokmål", "nynorsk", "no-nb", "no-nn", "localization", "i18n"]
+}

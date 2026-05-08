@@ -1,0 +1,38 @@
+{
+  "name": "floka-marketplace",
+  "owner": {
+    "name": "Floka AS",
+    "url": "https://floka.no"
+  },
+  "description": "Claude Code plugins from Floka AS — Norwegian-flavored AI tooling, plus operator-mode founder and developer tools that work the same in any language.",
+  "plugins": [
+    {
+      "name": "humanizer",
+      "source": "./humanizer",
+      "description": "Strip AI-writing tells from text. Universal patterns from Wikipedia's Signs of AI Writing, plus a Norwegian (bokmål/nynorsk) section covering anglicisms, særskriving, sin/sitt/sine, capitalization, number formatting, V2 word order, and form-consistency issues.",
+      "version": "1.0.1",
+      "tags": ["writing", "editing", "ai-detection", "norwegian", "bokmål", "nynorsk"]
+    },
+    {
+      "name": "board",
+      "source": "./board",
+      "description": "Build, audit, and consult a personal advisory board of operator/founder personas. Interactive 5-minute composer generates a tailored roster from your situation and biases; then channels those personas via /board:invoke, /board:meeting, and /board:pipeline. The board file is yours — local, editable, version-controllable.",
+      "version": "1.0.0",
+      "tags": ["advisors", "strategy", "founders", "decision-making", "personas", "coaching"]
+    },
+    {
+      "name": "no-nb",
+      "source": "./no-nb",
+      "description": "Translate English content into idiomatic Norwegian (bokmål by default, nynorsk on request) — by intent, not word-for-word. Auto-activates on translation requests; pairs with humanizer for the Norwegian audit pass.",
+      "version": "1.0.0",
+      "tags": ["translation", "norwegian", "bokmål", "nynorsk", "no-nb", "no-nn", "localization", "i18n"]
+    },
+    {
+      "name": "forge",
+      "source": "./forge",
+      "description": "Spec-driven autonomous development workflow. /forge:contract writes a thorough spec via code exploration, library research, and gray-area discussion. /forge:auto loops build→evaluate→fix until ACCEPT. Includes /forge:build, /forge:evaluate, /forge:parallel, /forge:pulse, /forge:status. Evidence-before-checkbox discipline and skeptical fresh-context evaluation built in.",
+      "version": "1.0.0",
+      "tags": ["spec-driven", "autonomous", "workflow", "build", "evaluate", "agentic-coding", "deepwiki", "playwright"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "humanizer",
+  "version": "1.0.0",
+  "description": "Strip AI-writing tells from text. Universal patterns from Wikipedia's Signs of AI Writing, plus a Norwegian (bokmål/nynorsk) section.",
+  "author": {
+    "name": "Floka AS",
+    "email": "post@floka.no",
+    "url": "https://floka.no"
+  },
+  "homepage": "https://github.com/floka-as/floka-marketplace/tree/main/humanizer",
+  "repository": "https://github.com/floka-as/floka-marketplace",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "ai-detection", "norwegian", "bokmål", "nynorsk"]
+}

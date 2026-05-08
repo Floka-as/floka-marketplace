@@ -1,0 +1,14 @@
+{
+  "name": "forge",
+  "version": "1.0.0",
+  "description": "Spec-driven autonomous development workflow. /forge:contract writes a thorough spec via code exploration, library research, and gray-area discussion. /forge:auto loops build→evaluate→fix until ACCEPT. /forge:build, /forge:evaluate, /forge:parallel, /forge:pulse, /forge:status complete the toolkit. The pattern: spec → autonomous build with evidence-before-checkbox discipline → skeptical fresh-context evaluation.",
+  "author": {
+    "name": "Floka AS",
+    "email": "post@floka.no",
+    "url": "https://floka.no"
+  },
+  "homepage": "https://github.com/Floka-as/floka-marketplace/tree/main/forge",
+  "repository": "https://github.com/Floka-as/floka-marketplace",
+  "license": "MIT",
+  "keywords": ["spec-driven", "autonomous", "workflow", "build", "evaluate", "agentic-coding", "deepwiki", "playwright"]
+}

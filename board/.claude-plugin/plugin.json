@@ -1,0 +1,14 @@
+{
+  "name": "board",
+  "version": "1.0.0",
+  "description": "Build, audit, and consult a personal advisory board of operator/founder personas. Interactive board-builder generates a tailored roster from a 5-minute interview, then channels those personas on demand for strategic decisions. Includes /board:build, /board:audit, /board:invoke, /board:meeting, and /board:pipeline commands. The board file is the user's — generated locally, edited freely, version-controllable.",
+  "author": {
+    "name": "Floka AS",
+    "email": "post@floka.no",
+    "url": "https://floka.no"
+  },
+  "homepage": "https://github.com/floka-as/floka-marketplace/tree/main/board",
+  "repository": "https://github.com/floka-as/floka-marketplace",
+  "license": "MIT",
+  "keywords": ["advisors", "strategy", "board", "founders", "bootstrapping", "saas", "gtm", "personas", "decision-making", "coaching"]
+}
