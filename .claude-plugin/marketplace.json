@@ -10,7 +10,7 @@
       "name": "humanizer",
       "source": "./humanizer",
       "description": "Strip AI-writing tells from text. Universal patterns from Wikipedia's Signs of AI Writing, plus a Norwegian (bokmål/nynorsk) section covering anglicisms, særskriving, sin/sitt/sine, capitalization, number formatting, V2 word order, and form-consistency issues.",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "tags": ["writing", "editing", "ai-detection", "norwegian", "bokmål", "nynorsk"]
     },
     {

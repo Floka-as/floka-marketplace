@@ -22,10 +22,11 @@ A Claude Code skill that strips signs of AI-generated writing from text — univ
 
 When you ask Claude to humanize, edit, or review text, this skill activates and:
 
-1. Scans for ~29 universal AI-writing patterns (em-dash overuse, rule of three, sycophantic openers, knowledge-cutoff hedges, AI vocabulary, copula avoidance, signposting, etc.)
+1. Scans for 33 universal AI-writing patterns (em-dash cut, rule of three, sycophantic openers, knowledge-cutoff and gap-filling hedges, AI vocabulary, copula avoidance, signposting, manufactured punchlines, aphorism formulas, conversational openers, etc.)
 2. Rewrites them in a more natural voice
 3. Runs an explicit anti-AI audit pass ("what makes this still sound AI-generated?")
-4. Optionally calibrates to a writing sample you provide
+4. Applies false-positive guardrails (what *not* to flag, signs of genuine human writing) so it preserves real voice instead of flattening it
+5. Optionally calibrates to a writing sample you provide
 
 For Norwegian text it additionally handles:
 
